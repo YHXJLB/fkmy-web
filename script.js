@@ -1,8 +1,8 @@
 // 服务器配置
 const SERVER_CONFIG = {
     international: {
-        ip: '202.189.10.53',
-        port: 10078,
+        ip: 'x17.ungc.com.cn',
+        port: 13025,
         startTime: new Date('2025-11-23T16:54:04')
     },
     netease: {
