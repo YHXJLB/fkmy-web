@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>下载中心 - 方块漫游生存服</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 背景图片 -->
+    <div class="background"></div>
+    <div class="frosted-overlay"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <i class="fas fa-cube"></i>
+                <span>方块漫游</span>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="back-home"><i class="fas fa-home"></i> 返回主页</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 汉堡菜单遮罩层 -->
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- 主内容区 -->
+    <main class="container">
+        <section class="glass-section slide-in-left">
+            <h2 class="section-title"><i class="fas fa-download"></i> 下载中心</h2>
+
+            <!-- 下载分类标签 -->
+            <div class="download-tabs">
+                <button class="tab-btn active" data-tab="netease"><i class="fas fa-gamepad"></i> 网易我的世界</button>
+                <button class="tab-btn" data-tab="bedrock"><i class="fas fa-cubes"></i> 基岩版Minecraft</button>
+                <button class="tab-btn" data-tab="java"><i class="fab fa-java"></i> Java版Minecraft</button>
+                <button class="tab-btn" data-tab="third-party"><i class="fas fa-rocket"></i> 第三方启动器</button>
+                <button class="tab-btn" data-tab="resource"><i class="fas fa-box-open"></i> 资源包</button>
+                <button class="tab-btn" data-tab="modpack"><i class="fas fa-archive"></i> 整合包</button>
+            </div>
+
+            <!-- 网易我的世界 -->
+            <div class="download-content active" id="netease">
+                <h3>网易我的世界下载</h3>
+                <div class="download-grid">
+                    <a href="https://azshareappdkms.3322.cc/appfile/com.netease.x19.apk?time=1773555980669&key=ed1600d499d2a0774448b28fc3010adc" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>网易移动版（安卓）</h4>
+                        <p>官方安卓客户端</p>
+                    </a>
+                    <a href="https://apps.apple.com/cn/app/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C-%E7%A7%BB%E5%8A%A8%E7%89%88/id1243986797" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-apple"></i></div>
+                        <h4>网易移动版（iOS）</h4>
+                        <p>官方iOS客户端</p>
+                    </a>
+                    <a href="https://adl.netease.com/d/g/mc/c/gw?type=pc" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>网易电脑版（Windows）</h4>
+                        <p>官方Windows客户端</p>
+                    </a>
+                    <a href="https://get.downkuai.com/download/182019" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-cloud"></i></div>
+                        <h4>网易云游戏（安卓）</h4>
+                        <p>云游戏客户端</p>
+                    </a>
+                    <a href="https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E6%B8%B8%E6%88%8F-%E6%B0%B8%E5%8A%AB%E6%97%A0%E9%97%B4-%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F-%E7%BB%88%E6%9C%AB%E5%9C%B0-%E6%96%B0%E7%89%88%E6%9C%AC%E4%B8%8A%E7%BA%BF/id1600879249?platform=ipad" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-cloud"></i></div>
+                        <h4>网易云游戏（iOS）</h4>
+                        <p>云游戏客户端</p>
+                    </a>
+                    <a href="https://apps.microsoft.com/detail/xp8jnfx1nkgmzc?hl=zh-CN&gl=CN" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>网易云游戏（Windows）</h4>
+                        <p>云游戏客户端</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 基岩版Minecraft -->
+            <div class="download-content" id="bedrock">
+                <h3>基岩版Minecraft</h3>
+                <div class="download-grid">
+                    <a href="https://www.xbox.com/zh-CN/games/store/minecraft-java-bedrock-edition-for-pc/9nxp44l49shj?ocid=storeforweb" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>基岩通用版（Windows）</h4>
+                        <p>官方Windows版</p>
+                    </a>
+                    <a href="https://www.123865.com/s/9HM9-7rA7A" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>基岩版 26.0.28（安卓）</h4>
+                        <p>第三方下载</p>
+                    </a>
+                    <a href="https://pan.quark.cn/s/dbb186adc244#/list/share" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>基岩版 1.21.132.1（安卓）</h4>
+                        <p>夸克网盘下载</p>
+                    </a>
+                    <a href="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/software/minecraft-pi-0.1.1.tar.gz.zip" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-microchip"></i></div>
+                        <h4>基岩版树莓派</h4>
+                        <p>注意：不能玩服务器</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Java版Minecraft -->
+            <div class="download-content" id="java">
+                <h3>Java版Minecraft（官方）</h3>
+                <div class="download-grid">
+                    <a href="https://aka.ms/minecraftClientGameCoreWindows" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>Java版官方（Windows）</h4>
+                        <p>官方GameCore版本</p>
+                    </a>
+                    <a href="https://aka.ms/minecraftClientWindows" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-apple"></i></div>
+                        <h4>Java版官方（Mac）</h4>
+                        <p>官方Mac版本</p>
+                    </a>
+                    <a href="https://launcher.mojang.com/download/Minecraft.deb" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-linux"></i></div>
+                        <h4>Java版官方（DEBIAN）</h4>
+                        <p>官方Linux版本</p>
+                    </a>
+                    <a href="https://aka.ms/minecraftClientWindows" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>Java旧版官方（Windows）</h4>
+                        <p>旧版官方启动器</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 第三方启动器 -->
+            <div class="download-content" id="third-party">
+                <h3>Java版第三方启动器</h3>
+                <div class="download-grid">
+                    <a href="https://pan.quark.cn/s/2470fff448b5#/list/share" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>PCL2启动器（Windows）</h4>
+                        <p>夸克网盘下载</p>
+                    </a>
+                    <a href="https://pclce-web.demo.fis.ink/download" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>PCL社区版（Windows）</h4>
+                        <p>社区版本</p>
+                    </a>
+                    <a href="https://d4.soft9567.com/android4/20250529/PCLqdq.apk" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>PCL移动版（安卓）</h4>
+                        <p>安卓移动版</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/01012wMyDn1yZvkkKMXgCqy28RB" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>HMCL（Windows）</h4>
+                        <p>Hello Minecraft! Launcher</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/4CvLh19c7csf5mte6cWBHJL4v8C" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-globe"></i></div>
+                        <h4>HMCL（UNIVERSAL）</h4>
+                        <p>通用版本</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/26e105cs72g0h5FzpOjIConhDjA" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-apple"></i></div>
+                        <h4>HMCL（Mac）</h4>
+                        <p>Mac版本</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/fkl5uOPzFtglm4fa1970BxkQoLB" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-windows"></i></div>
+                        <h4>HMCL怀旧版（Windows）</h4>
+                        <p>怀旧版本</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/6Ulj8yF1c57TiGlnEtnvvE3s5hC" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-apple"></i></div>
+                        <h4>HMCL怀旧版（Mac）</h4>
+                        <p>怀旧Mac版本</p>
+                    </a>
+                    <a href="https://asset.cnb.cool/assets/t/aGnRK4KJcrk1603qAD0cpDgn2JD" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-globe"></i></div>
+                        <h4>HMCL怀旧版（UNIVERSAL）</h4>
+                        <p>怀旧通用版本</p>
+                    </a>
+                    <a href="https://get.downkuai.com/download/168088" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>HMCLPE（安卓）</h4>
+                        <p>安卓PE版本</p>
+                    </a>
+                    <a href="https://get.downkuai.com/download/128164" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fab fa-android"></i></div>
+                        <h4>FCL启动器（安卓）</h4>
+                        <p>Fire Craft Launcher</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 资源包 -->
+            <div class="download-content" id="resource">
+                <h3>基岩版资源包</h3>
+                <div class="download-grid">
+                    <a href="https://klpbbs.com/fj.php?aid=318465&tid=107757&filename=X-Ray+by+FelixTW.mcpack&size=396821&time=2023-08-06%2023:27:10&tttt=ySO%2FxV7gCOGrqNVmKtf9skcBhMN4AFIW%2BTkjTKiPzRsq2Pg9nKsfV6BUIIHjQi%2B%2BJBKIuNv0jqKA5X97czwR8g%3D%3D&s=14603dea092853aae1ca3a433cb9659c" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-box"></i></div>
+                        <h4>可开关矿透</h4>
+                        <p>X-Ray资源包</p>
+                    </a>
+                    <a href="https://www.mediafire.com/file/3v8g7f06zieohxz/Better_Glass_Resource_Pack.mcpack/file" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-box"></i></div>
+                        <h4>无缝玻璃</h4>
+                        <p>Better Glass资源包</p>
+                    </a>
+                    <a href="https://klpbbs.com/fj.php?aid=476500&tid=165318&filename=Actions+and+Stuff+1.5.1.mcpack&size=14132359&time=2025-08-28%2020:44:53&tttt=At9zL5Vl2meomx0%2BG8%2FIEJIbTwr8Kc9vhpg051Nx1Lz4kQ4w0y53mlylHB84ZldlKFmjh9XSEiH9p8rw4QOw7g%3D%3D&s=f35f45eb550e7508f13dd2c382bb306b" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-box"></i></div>
+                        <h4>ActionStuff 1.5.1</h4>
+                        <p>动作素材资源包</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 整合包 -->
+            <div class="download-content" id="modpack">
+                <h3>推荐整合包</h3>
+                <div class="download-grid">
+                    <a href="https://www.wurstclient.net/download/" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-archive"></i></div>
+                        <h4>WURST</h4>
+                        <p>著名的作弊客户端</p>
+                    </a>
+                    <a href="https://www.soarclient.org/" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-archive"></i></div>
+                        <h4>SoarClient（Windows）</h4>
+                        <p>优秀的客户端</p>
+                    </a>
+                    <a href="https://modrinth.com/modpack/xavier-optimized" target="_blank" class="download-card">
+                        <div class="download-icon"><i class="fas fa-archive"></i></div>
+                        <h4>Xavier Optimized</h4>
+                        <p>优化整合包</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 方块漫游生存服. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> for Minecraft Community</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

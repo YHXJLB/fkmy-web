@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>方块漫游生存服 - Minecraft服务器官网</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 背景图片 -->
+    <div class="background"></div>
+    <div class="frosted-overlay"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <i class="fas fa-cube"></i>
+                <span>方块漫游</span>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">关于本服</a></li>
+                <li><a href="#community">交流社区</a></li>
+                <li><a href="#online">在线查询</a></li>
+                <li><a href="#client">下载中心</a></li>
+                <li><a href="links.html">友情链接</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 汉堡菜单遮罩层 -->
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- 主内容区 -->
+    <main class="container">
+        <!-- 关于本服板块 -->
+        <section id="about" class="glass-section slide-in-left">
+            <h2 class="section-title"><i class="fas fa-info-circle"></i> 关于本服</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="main-description">
+                        方块漫游休闲生存服务器，是一款养老休闲的Minecraft服务器，以佛系休闲生存为主要玩法。服务器内玩家气氛融洽、系统丰富完善、技术人员对服务器进行了优化。我们以提升玩家体验为己任，全力打造一个优质的生存服。并且，我们在国际服开设了基岩版、Java版互通的插件服务器，在网易服开设了租赁服。制作了完善的系统，可以保证玩家的游戏体验。
+                    </p>
+                </div>
+
+                <div class="tip-box">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>在交流社区板块中，进入社区可获得服务器IP地址或服务器号。</p>
+                </div>
+            </div>
+
+            <div class="server-info">
+                <!-- 国际服信息 -->
+                <div class="server-card">
+                    <h3><i class="fas fa-globe"></i> 国际服</h3>
+                    <div class="server-details">
+                        <p><i class="fas fa-clock"></i> <strong>开服时间:</strong> 2025年11月23日 16:54:04</p>
+                        <p><i class="fas fa-hourglass-half"></i> <strong>服务器运行了:</strong> <span id="international-uptime" class="uptime-counter">计算中...</span></p>
+                        <p><i class="fas fa-users"></i> <strong>服务器在线玩家数:</strong> <span id="international-players" class="player-count">查询中...</span></p>
+                    </div>
+                </div>
+
+                <!-- 网易服信息 -->
+                <div class="server-card">
+                    <h3><i class="fas fa-gamepad"></i> 网易服</h3>
+                    <div class="server-details">
+                        <p><i class="fas fa-clock"></i> <strong>开服时间:</strong> 2025年1月4日 15:16:00</p>
+                        <p><i class="fas fa-hourglass-half"></i> <strong>服务器运行了:</strong> <span id="netease-uptime" class="uptime-counter">计算中...</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 交流社区板块 -->
+        <section id="community" class="glass-section slide-in-right">
+            <h2 class="section-title"><i class="fas fa-users"></i> 交流社区</h2>
+            
+            <div class="community-container">
+                <!-- 国际版社区 -->
+                <div class="community-group">
+                    <h3><i class="fas fa-globe"></i> 国际版</h3>
+                    <div class="community-buttons">
+                        <a href="https://qm.qq.com/q/HAPlfTU1CU" target="_blank" class="community-btn qq-btn">
+                            <i class="fab fa-qq"></i>
+                            <span>官方QQ总群</span>
+                        </a>
+                        <a href="https://kook.vip/uBRC7n" target="_blank" class="community-btn kook-btn">
+                            <i class="fas fa-comments"></i>
+                            <span>官方KOOK</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 网易版社区 -->
+                <div class="community-group">
+                    <h3><i class="fas fa-gamepad"></i> 网易版</h3>
+                    <div class="community-buttons">
+                        <a href="https://qm.qq.com/q/PKbXUDAKE8" target="_blank" class="community-btn qq-btn">
+                            <i class="fab fa-qq"></i>
+                            <span>官方QQ总群</span>
+                        </a>
+                        <a href="https://kook.vip/uBRC7n" target="_blank" class="community-btn kook-btn">
+                            <i class="fas fa-comments"></i>
+                            <span>官方KOOK</span>
+                        </a>
+                        <a href="https://pd.qq.com/s/f0htovklb" target="_blank" class="community-btn qq-channel-btn">
+                            <i class="fas fa-channel"></i>
+                            <span>官方QQ频道</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 在线查询板块 -->
+        <section id="online" class="glass-section slide-in-left">
+            <h2 class="section-title"><i class="fas fa-search"></i> 在线查询</h2>
+
+            <div class="online-check">
+                <div class="server-selector">
+                    <h3><i class="fas fa-globe"></i> 国际服</h3>
+                    <p class="server-description">查询当前在线玩家信息</p>
+                    <button id="check-online-btn" class="check-btn" type="button" onclick="window.checkOnlinePlayers()">
+                        <i class="fas fa-users"></i>
+                        查询在线玩家
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 下载中心板块 -->
+        <section id="client" class="glass-section slide-in-right">
+            <h2 class="section-title"><i class="fas fa-download"></i> 下载中心</h2>
+
+            <div class="client-card">
+                <h3><i class="fas fa-cloud-download-alt"></i> 一站式下载</h3>
+                <p class="client-description">
+                    提供网易我的世界、基岩版、Java版、第三方启动器、资源包和整合包等多种资源下载。
+                </p>
+                <a href="download.html" class="download-btn">
+                    <i class="fas fa-download"></i>
+                    下载中心
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 方块漫游生存服. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> for Minecraft Community</p>
+        </div>
+    </footer>
+
+    <!-- 在线玩家查询模态框 -->
+    <div id="player-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-users"></i> 国际服在线玩家</h3>
+                <button class="close-btn" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="player-list">
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>正在查询在线玩家...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
